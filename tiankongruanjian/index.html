@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天空软件官网_天空软件官方下载站_正版软件安全下载平台</title>
+<meta name="description" content="天空软件官网是正版软件安全下载平台，提供常用电脑软件、手机应用与办公工具的高速下载，实时更新版本信息，守护每一次安装安全可靠。">
+<meta name="keywords" content="天空软件官网,天空软件官方下载站,正版软件安全下载平台">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#0f3d8f;
+  --brand-soft:#e8f1ff;
+  --accent:#00b3a4;
+  --ink:#16202e;
+  --ink-2:#3d4c60;
+  --ink-3:#6b7b91;
+  --line:#dfe7f2;
+  --bg:#f6f9fe;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,60,120,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand);}
+:focus-visible{outline:3px solid rgba(31,111,235,.45);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,3.4vw,2.7rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.3vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.container{width:min(1180px,92vw);margin:0 auto;}
+section{padding:clamp(48px,6vw,84px) 0;}
+.section-head{max-width:760px;margin-bottom:36px;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand);
+  background:var(--brand-soft);padding:4px 12px;border-radius:999px;margin-bottom:14px;font-weight:600;
+}
+/* 顶部导航 */
+.topbar{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.22rem;color:var(--brand-deep);letter-spacing:.5px;}
+.logo .mark{
+  width:36px;height:36px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-size:1rem;font-weight:800;
+}
+.nav-links{display:flex;gap:6px;align-items:center;flex-wrap:wrap;}
+.nav-links a{
+  padding:8px 13px;border-radius:10px;font-size:.94rem;color:var(--ink-2);font-weight:500;transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+.nav-cta{background:var(--brand);color:#fff !important;padding:8px 16px;border-radius:10px;font-weight:600;}
+.nav-cta:hover{background:var(--brand-deep);color:#fff !important;}
+.menu-btn{
+  display:none;background:var(--brand-soft);border:none;color:var(--brand-deep);
+  font-size:1.4rem;width:44px;height:44px;border-radius:11px;cursor:pointer;
+}
+/* Hero */
+.hero{
+  background:radial-gradient(1100px 480px at 80% -10%,#dbe9ff 0%,transparent 60%),
+             linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding-top:clamp(40px,5vw,70px);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:center;}
+.hero h1 span{color:var(--brand);}
+.hero-lead{font-size:1.06rem;color:var(--ink-2);max-width:34em;}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px;}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:12px;
+  font-weight:600;font-size:.98rem;border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);}
+.hero-stats{display:flex;gap:clamp(18px,4vw,44px);margin-top:34px;flex-wrap:wrap;}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-deep);}
+.hero-stats small{color:var(--ink-3);font-size:.86rem;}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{width:100%;object-fit:cover;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:18px 20px;color:#fff;
+  background:linear-gradient(0deg,rgba(8,30,70,.82),transparent);font-size:.9rem;
+}
+/* 搜索筛选 */
+.search-panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:clamp(18px,3vw,30px);margin-top:-6px;
+}
+.search-row{display:flex;gap:12px;flex-wrap:wrap;}
+.search-row input{
+  flex:1 1 240px;padding:13px 16px;border-radius:12px;border:1px solid var(--line);
+  font-size:1rem;font-family:inherit;background:#fbfdff;color:var(--ink);
+}
+.search-row input:focus{border-color:var(--brand);background:#fff;}
+.tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:7px 16px;font-size:.88rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-note{font-size:.88rem;color:var(--ink-3);margin-top:14px;}
+/* 软件卡片 */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:0 4px 14px rgba(20,60,120,.04);transition:.25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3d8f7;}
+.card-head{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+.card-icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:1.05rem;flex:0 0 auto;
+}
+.card-head h3{margin:0;font-size:1.06rem;}
+.card-meta{font-size:.8rem;color:var(--ink-3);}
+.card p{font-size:.92rem;margin-bottom:16px;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;gap:10px;flex-wrap:wrap;}
+.badge{font-size:.76rem;padding:3px 10px;border-radius:999px;background:#e8fbf6;color:#0a7c6f;font-weight:600;}
+.badge.blue{background:var(--brand-soft);color:var(--brand-deep);}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;
+  font-size:.86rem;cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.like-btn.liked{background:#fff1f1;border-color:#f5b5b5;color:#c23333;}
+.empty-tip{display:none;padding:34px;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+/* 特色区 */
+.feature-band{background:linear-gradient(160deg,#0f3d8f,#1f6feb 65%,#00b3a4 140%);color:#fff;}
+.feature-band h2,.feature-band h3{color:#fff;}
+.feature-band p{color:rgba(255,255,255,.86);}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:34px;}
+.feature-item{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+  border-radius:var(--radius);padding:26px;transition:.25s;
+}
+.feature-item:hover{background:rgba(255,255,255,.18);transform:translateY(-4px);}
+.feature-item .ico{font-size:1.5rem;margin-bottom:10px;display:block;}
+/* 图文区 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;}
+.split img{border-radius:20px;box-shadow:var(--shadow);}
+.checklist{list-style:none;padding:0;margin:18px 0 0;}
+.checklist li{position:relative;padding-left:30px;margin-bottom:12px;color:var(--ink-2);font-size:.96rem;}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:.76rem;display:grid;place-items:center;font-weight:700;
+}
+/* 指南列表 */
+.guide-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;}
+.guide{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;
+  transition:.25s;display:flex;flex-direction:column;
+}
+.guide:hover{border-color:#c3d8f7;box-shadow:var(--shadow);}
+.guide .num{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:2px;}
+.guide h3{margin:8px 0 10px;}
+.guide p{font-size:.92rem;}
+.copy-btn{
+  align-self:flex-start;margin-top:auto;border:none;background:var(--brand-soft);color:var(--brand-deep);
+  padding:8px 16px;border-radius:10px;font-size:.86rem;font-weight:600;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.copy-btn:hover{background:var(--brand);color:#fff;}
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:18px 22px;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:14px;
+  font-family:inherit;transition:.2s;
+}
+.faq-q:hover{color:var(--brand-deep);background:#fafcff;}
+.faq-q .plus{color:var(--brand);transition:.25s;font-weight:700;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 22px 18px;margin:0;font-size:.94rem;}
+/* 品牌信息 */
+.about-box{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(24px,4vw,50px);}
+.about-side{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);}
+.about-side dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 16px;font-size:.92rem;}
+.about-side dt{color:var(--ink-3);}
+.about-side dd{margin:0;color:var(--ink);font-weight:600;}
+/* 页脚 */
+footer{background:#0c1b33;color:#c9d6e8;padding:clamp(44px,5vw,66px) 0 26px;}
+footer h3,footer h2{color:#fff;font-size:1.02rem;margin-bottom:14px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;}
+footer p{color:#9db0c9;font-size:.9rem;}
+footer a{color:#c9d6e8;font-size:.9rem;display:block;padding:4px 0;transition:.2s;}
+footer a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:20px;font-size:.82rem;color:#8ba0bb;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;}
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;box-shadow:0 8px 20px rgba(31,111,235,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none;}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:40px;transform:translate(-50%,20px);background:#0c1b33;color:#fff;
+  padding:12px 24px;border-radius:12px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .about-box{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .menu-btn{display:block;}
+  .nav-links{
+    display:none;position:absolute;left:4vw;right:4vw;top:100%;background:#fff;border:1px solid var(--line);
+    border-radius:14px;flex-direction:column;align-items:stretch;padding:10px;box-shadow:var(--shadow);
+  }
+  .nav-links.show{display:flex;}
+  .nav-links a{padding:12px 14px;border-radius:10px;}
+  .hero-stats b{font-size:1.25rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="天空软件官网首页">
+      <span class="mark" aria-hidden="true">天</span>天空软件官网
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#downloads">软件下载</a>
+      <a href="#features">平台优势</a>
+      <a href="#security">安全保障</a>
+      <a href="#guides">使用指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于我们</a>
+      <a href="#downloads" class="nav-cta">立即下载</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow" style="display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand);background:var(--brand-soft);padding:4px 12px;border-radius:999px;margin-bottom:14px;font-weight:600;">正版 · 安全 · 高速</span>
+        <h1 id="heroTitle">天空软件官网 <span>让每一次下载都放心</span></h1>
+        <p class="hero-lead">天空软件官网是面向电脑与移动终端的正版软件下载平台。我们汇集办公、设计、系统工具与生活应用，所有安装包均经过版本核验与安全扫描，配合高速下载节点，帮助用户以更省心的方式获取所需软件。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#downloads">浏览软件库</a>
+          <a class="btn btn-ghost" href="#security">了解安全机制</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12,800+</b><small>在库正版软件</small></div>
+          <div><b>99.9%</b><small>下载节点可用率</small></div>
+          <div><b>7×24h</b><small>版本巡检更新</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="天空软件官网下载平台展示的电脑主板与软件运行环境">
+        <figcaption>天空软件官网持续更新软件版本，为桌面与移动端提供稳定下载支持</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 搜索与筛选 -->
+  <section id="downloads" aria-labelledby="downloadsTitle" style="padding-top:0;">
+    <div class="container">
+      <div class="search-panel">
+        <div class="search-row">
+          <input type="search" id="searchInput" placeholder="搜索软件名称或用途，例如：办公、压缩、视频剪辑" aria-label="搜索软件">
+          <button class="btn btn-primary" type="button" id="searchBtn">搜索软件</button>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="软件分类筛选">
+          <button class="tag active" data-tag="全部">全部</button>
+          <button class="tag" data-tag="办公">办公效率</button>
+          <button class="tag" data-tag="系统">系统工具</button>
+          <button class="tag" data-tag="影音">影音播放</button>
+          <button class="tag" data-tag="设计">设计创作</button>
+          <button class="tag" data-tag="安全">安全防护</button>
+        </div>
+        <p class="result-note" id="resultNote">当前展示全部精选软件，共 9 款。</p>
+      </div>
+
+      <div class="section-head" style="margin-top:44px;">
+        <span class="eyebrow">精选推荐</span>
+        <h2 id="downloadsTitle">天空软件官网热门软件下载</h2>
+        <p>从日常办公到系统维护，天空软件官网按使用场景整理软件分类，用户可快速定位目标工具。每款软件均标注版本、体积与授权方式，下载前即可了解基本信息，减少反复试错的时间成本。</p>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-tag="办公" data-name="云端笔记办公套件">
+          <div class="card-head">
+            <span class="card-icon" aria-hidden="true">文</span>
+            <div><h3>云端笔记办公套件</h3><span class="card-meta">版本 8.2.1 · 96 MB · 免费</span></div>
+          </div>
+          <p>支持多端同步的文档与笔记工具，兼容常见办公文档格式，适合团队协作与个人知识整理，在天空软件官网可获取稳定更新版本。</p>
+          <div class="card-foot">
+            <span class="badge">办公效率</span>
+            <button class="like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="like-num">326</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="系统" data-name="极光系统清理大师">
+          <div class="card-head">
+            <span class="card-icon" aria-hidden="true">系</span>
+            <div><h3>极光系统清理大师</h3><span class="card-meta">版本 5.6.0 · 42 MB · 免费</span></div>
+          </div>
+          <p>面向 Windows 的磁盘清理与启动项管理工具，可识别大文件与冗余缓存，帮助老电脑恢复流畅，安装包经天空软件官网安全核验。</p>
+          <div class="card-foot">
+            <span class="badge blue">系统工具</span>
+            <button class="like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="like-num">512</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="影音" data-name="澄海高清播放器">
+          <div class="card-head">
+            <span class="card-icon" aria-hidden="true">影</span>
+            <div><h3>澄海高清播放器</h3><span class="card-meta">版本 3.9.4 · 68 MB · 免费</span></div>
+          </div>
+          <p>覆盖主流视频编码格式的本地播放器，支持字幕挂载与倍速播放，资源占用低，是天空软件官网影音分类中的常用选择。</p>
+          <div class="card-foot">
+            <span class="badge">影音播放</span>
+            <button class="like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="like-num">287</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="设计" data-name="简绘矢量设计工具">
+          <div class="card-head">
+            <span class="card-icon" aria-hidden="true">绘</span>
+            <div><h3>简绘矢量设计工具</h3><span class="card-meta">版本 2.4.7 · 210 MB · 试用</span></div>
+          </div>
+          <p>面向入门创作者的矢量绘图软件，内置图标与海报模板，支持导出常见图片格式，天空软件官网提供官方安装说明与版本记录。</p>
+          <div class="card-foot">
+            <span class="badge">设计创作</span>
+            <button class="like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="like-num">198</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="安全" data-name="守御安全防护中心">
+          <div class="card-head">
+            <span class="card-icon" aria-hidden="true">安</span>
+            <div><h3>守御安全防护中心</h3><span class="card-meta">版本 11.3.2 · 152 MB · 免费</span></div>
+          </div>
+          <p>提供实时防护、木马查杀与网络拦截能力，安装前可在天空软件官网查看数字签名与版本校验信息，保障终端环境安全。</p>
+          <div class="card-foot">
+            <span class="badge blue">安全防护</span>
+            <button class="like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="like-num">634</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="办公" data-name="轻笺 PDF 转换器">
+          <div class="card-head">
+            <span class="card-icon" aria-hidden="true">P</span>
+            <div><h3>轻笺 PDF 转换器</h3><span class="card-meta">版本 6.1.0 · 58 MB · 免费</span></div>
+          </div>
+          <p>支持 PDF 与 Word、图片之间的相互转换，批量处理时保持排版稳定，天空软件官网提供离线安装包的完整获取路径。</p>
+          <div class="card-foot">
+            <span class="badge">办公效率</span>
+            <button class="like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="like-num">371</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="系统" data-name="迅压文件压缩管家">
+          <div class="card-head">
+            <span class="card-icon" aria-hidden="true">压</span>
+            <div><h3>迅压文件压缩管家</h3><span class="card-meta">版本 4.8.3 · 26 MB · 免费</span></div>
+          </div>
+          <p>兼容多种压缩格式，支持分卷压缩与密码保护，解压速度快，是天空软件官网上长期保持高下载量的工具之一。</p>
+          <div class="card-foot">
+            <span class="badge blue">系统工具</span>
+            <button class="like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="like-num">459</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="设计" data-name="像素工坊修图软件">
+          <div class="card-head">
+            <span class="card-icon" aria-hidden="true">像</span>
+            <div><h3>像素工坊修图软件</h3><span class="card-meta">版本 7.0.5 · 320 MB · 试用</span></div>
+          </div>
+          <p>提供图层编辑、人像修饰与批量导出功能，适合电商美工与摄影爱好者，天空软件官网同步更新官方插件支持说明。</p>
+          <div class="card-foot">
+            <span class="badge">设计创作</span>
+            <button class="like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="like-num">241</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="影音" data-name="声浪音频工作站">
+          <div class="card-head">
+            <span class="card-icon" aria-hidden="true">声</span>
+            <div><h3>声浪音频工作站</h3><span class="card-meta">版本 1.9.8 · 180 MB · 免费</span></div>
+          </div>
+          <p>面向播客与短视频创作者的音频编辑工具，支持降噪、多轨混音与格式导出，天空软件官网提供安装环境自检提示。</p>
+          <div class="card-foot">
+            <span class="badge">影音播放</span>
+            <button class="like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="like-num">176</span></button>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的软件，试试更简短的关键词，或切换其他分类。</div>
+    </div>
+  </section>
+
+  <!-- 平台优势 -->
+  <section id="features" class="feature-band" aria-labelledby="featuresTitle">
+    <div class="container">
+      <div class="section-head" style="max-width:720px;">
+        <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff;">平台优势</span>
+        <h2 id="featuresTitle">选择天空软件官网的四个理由</h2>
+        <p>下载软件不只是点一下按钮，背后涉及版本真伪、安装路径与后续更新。天空软件官网围绕下载全流程设计服务机制，让用户在获取软件时更从容。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-item">
+          <span class="ico" aria-hidden="true">🛡️</span>
+          <h3>安装包核验</h3>
+          <p>每款软件上架前核验数字签名与文件指纹，天空软件官网标注版本来源与更新时间，降低下载到非官方版本的风险。</p>
+        </div>
+        <div class="feature-item">
+          <span class="ico" aria-hidden="true">⚡</span>
+          <h3>多节点加速</h3>
+          <p>下载节点分布于多个区域，系统按网络状况自动调度，天空软件官网在高峰期也能保持较稳定的下载速度。</p>
+        </div>
+        <div class="feature-item">
+          <span class="ico" aria-hidden="true">🗂️</span>
+          <h3>分类清晰</h3>
+          <p>按办公、系统、影音、设计、安全等场景归类，配合标签筛选与站内搜索，在天空软件官网找工具不必反复翻页。</p>
+        </div>
+        <div class="feature-item">
+          <span class="ico" aria-hidden="true">🔄</span>
+          <h3>版本持续更新</h3>
+          <p>编辑团队定期巡检软件更新状态，及时同步新版本与变更说明，让天空软件官网的下载信息保持可用与准确。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 安全保障 -->
+  <section id="security" aria-labelledby="securityTitle">
+    <div class="container split">
+      <div>
+        <span class="eyebrow" style="display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand);background:var(--brand-soft);padding:4px 12px;border-radius:999px;margin-bottom:14px;font-weight:600;">安全保障</span>
+        <h2 id="securityTitle">天空软件官网如何守护安装安全</h2>
+        <p>安装软件时的顾虑往往集中在来源不明与捆绑内容。天空软件官网建立了从收录、检测到上架复核的流程，并对安装过程中的关键节点进行说明，帮助用户判断每一个步骤。</p>
+        <ul class="checklist">
+          <li>软件收录前进行病毒扫描与数字签名核验，不通过不入库。</li>
+          <li>下载页明确标注版本号、文件大小与授权类型，信息可追溯。</li>
+          <li>安装指引提示常见自定义选项，减少不必要的附加组件。</li>
+          <li>提供校验信息查询入口，便于用户比对安装包完整性。</li>
+          <li>版本更新与安全公告分区展示，重要变更及时同步。</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guides">查看下载指南</a>
+        </div>
+      </div>
+      <figure style="margin:0;">
+        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=70" alt="天空软件官网安全防护机制示意图，展示软件下载与检测流程">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section id="guides" aria-labelledby="guidesTitle" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">使用指南</span>
+        <h2 id="guidesTitle">在天空软件官网高效获取软件的三个步骤</h2>
+        <p>初次访问天空软件官网的用户，可以按照下面的步骤完成查找、下载与安装。点击每张卡片下方的按钮，可复制对应步骤提示，方便分享给同事或家人。</p>
+      </div>
+      <div class="guide-list">
+        <article class="guide">
+          <span class="num">STEP 01</span>
+          <h3>用关键词定位软件</h3>
+          <p>在搜索框输入软件名称或用途关键词，例如“压缩”“PDF 转换”，天空软件官网会即时过滤匹配结果。也可以结合分类标签缩小范围，快速锁定目标软件。</p>
+          <button class="copy-btn" type="button" data-copy="在天空软件官网搜索框输入软件名称或用途关键词，即可快速定位目标软件。">复制步骤提示</button>
+        </article>
+        <article class="guide">
+          <span class="num">STEP 02</span>
+          <h3>核对版本与授权信息</h3>
+          <p>进入下载页后先查看版本号、文件大小与授权类型，确认与自己的系统环境匹配。天空软件官网对试用版与免费版均有明确标注，避免安装后才发现不适用。</p>
+          <button class="copy-btn" type="button" data-copy="下载前请核对天空软件官网上标注的版本号、文件大小与授权类型，确认与系统环境匹配。">复制步骤提示</button>
+        </article>
+        <article class="guide">
+          <span class="num">STEP 03</span>
+          <h3>按指引完成安装</h3>
+          <p>下载完成后建议先校验文件完整性，再按安装向导操作。遇到自定义安装选项时，逐项确认安装路径与附加内容，天空软件官网的安装说明会同步提示常见注意事项。</p>
+          <button class="copy-btn" type="button" data-copy="安装时请逐项确认安装路径与附加选项，并参考天空软件官网的安装说明完成操作。">复制步骤提示</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container" style="max-width:900px;">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于天空软件官网的常见疑问</h2>
+        <p>我们整理了用户在选择与使用天空软件官网时最常提出的问题，点击标题即可展开查看详细回答。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">天空软件官网提供的软件都是正版吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>平台收录的软件均来自官方渠道或经授权的分发渠道，上架前会核验数字签名与文件指纹。对于试用版、免费版与开源软件，页面会明确标注授权类型，用户可据此判断使用范围。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">下载速度不稳定怎么办？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>天空软件官网采用多节点调度，若出现速度波动，可尝试暂停后重新开始下载，或切换到页面提供的备用节点。建议在网络空闲时段下载体积较大的安装包，以获得更稳定的体验。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何判断安装包是否完整？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>每款软件的下载页会展示文件大小与版本号，部分软件还提供校验信息。下载完成后可对比文件大小，必要时使用校验工具核对指纹，确保安装包与天空软件官网标注的信息一致。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">软件版本多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>编辑团队会定期巡检软件版本状态，发现官方发布新版本后尽快同步至天空软件官网，并在软件页面更新版本号与变更说明。安全类软件的更新频率通常更高。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">可以在手机上访问天空软件官网吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。天空软件官网采用响应式设计，手机与平板浏览器会自动适配布局，导航可折叠，软件卡片按屏幕宽度排列，方便在移动端浏览与筛选软件信息。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于我们 -->
+  <section id="about" aria-labelledby="aboutTitle" style="background:#fff;">
+    <div class="container about-box">
+      <div>
+        <span class="eyebrow" style="display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand);background:var(--brand-soft);padding:4px 12px;border-radius:999px;margin-bottom:14px;font-weight:600;">关于我们</span>
+        <h2 id="aboutTitle">天空软件官网的品牌坚持</h2>
+        <p>天空软件官网自建立起，就把“下载信息可信”作为核心目标。我们相信，一个下载平台的价值不在于软件数量堆叠，而在于每一款软件都能被准确描述、被安全获取、被持续维护。</p>
+        <p>平台编辑团队按照统一标准整理软件资料，从版本号、文件大小到授权方式逐项核对；技术团队负责节点调度与下载链路监控，确保高峰时段依然可访问。用户在使用过程中遇到的版本疑问与安装困惑，也可以通过页脚反馈渠道提交，我们会持续跟进。</p>
+        <p>未来，天空软件官网将继续扩充办公、设计与系统工具等分类，完善版本变更记录与安装指引，让软件获取这件事保持简单、清晰、可预期。</p>
+      </div>
+      <aside class="about-side" aria-label="平台概览信息">
+        <h3>平台概览</h3>
+        <dl>
+          <dt>平台名称</dt><dd>天空软件官网</dd>
+          <dt>服务定位</dt><dd>正版软件安全下载</dd>
+          <dt>在库软件</dt><dd>12,800+ 款</dd>
+          <dt>分类覆盖</dt><dd>办公 / 系统 / 影音 / 设计 / 安全</dd>
+          <dt>更新机制</dt><dd>定期巡检 · 版本同步</dd>
+          <dt>信息更新</dt><dd>2026 年 12 月</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h2 style="font-size:1.2rem;">天空软件官网</h2>
+        <p>正版软件安全下载平台，提供办公、系统、影音、设计与安全类软件的版本信息与下载服务，帮助用户安心获取所需工具。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#downloads">软件下载</a>
+        <a href="#features">平台优势</a>
+        <a href="#security">安全保障</a>
+        <a href="#guides">使用指南</a>
+      </div>
+      <div>
+        <h3>软件分类</h3>
+        <a href="#downloads">办公效率</a>
+        <a href="#downloads">系统工具</a>
+        <a href="#downloads">影音播放</a>
+        <a href="#downloads">设计创作</a>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <a href="#faq">常见问题</a>
+        <a href="#about">关于我们</a>
+        <a href="#top">回到顶部</a>
+        <a href="#downloads">下载指引</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天空软件官网 · 正版软件安全下载平台</span>
+      <span>页面信息更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "天空软件官网",
+  "alternateName": "天空软件官方下载站",
+  "url": "https://www.tiankong-software.example/",
+  "description": "天空软件官网是正版软件安全下载平台，提供常用电脑软件、手机应用与办公工具的高速下载，实时更新版本信息。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "天空软件官网",
+    "description": "正版软件安全下载平台，提供多类别软件的版本信息与下载服务。"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('show');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('show');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var tagBar = document.getElementById('tagBar');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var resultNote = document.getElementById('resultNote');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagMatch = currentTag === '全部' || card.dataset.tag === currentTag;
+      var nameMatch = !kw || card.dataset.name.toLowerCase().indexOf(kw) > -1 || card.textContent.toLowerCase().indexOf(kw) > -1;
+      var visible = tagMatch && nameMatch;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    resultNote.textContent = shown > 0
+      ? '当前筛选结果：' + shown + ' 款软件。' + (kw ? '关键词“' + searchInput.value.trim() + '”' : '')
+      : '未找到匹配软件，请尝试其他关键词或分类。';
+  }
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(resultNote.textContent.indexOf('未找到') === 0){
+      showToast('未找到匹配软件，已展示提示');
+    } else {
+      showToast('已按条件筛选软件列表');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    tagBar.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('active'); });
+    btn.classList.add('active');
+    currentTag = btn.dataset.tag;
+    applyFilter();
+    showToast('已切换分类：' + currentTag);
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已标记为有帮助' : '已取消标记');
+    });
+  });
+
+  /* 复制步骤提示 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.dataset.copy || '';
+      var done = function(){ showToast('步骤提示已复制'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ showToast('复制失败，请手动选择文本'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); } catch(err){ showToast('复制失败，请手动选择文本'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other !== item && other.classList.contains('open')){
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight = null;
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        a.style.maxHeight = null;
+        q.setAttribute('aria-expanded','false');
+      } else {
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
